@@ -1,0 +1,10 @@
+{
+  "name": "eshop-bajpeyi",
+  "version": "1.0.0",
+  "description": "Abhi's Electronic Shop with AI Shopping Agent",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
